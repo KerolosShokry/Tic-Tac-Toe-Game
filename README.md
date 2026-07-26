@@ -2,9 +2,17 @@
 
 A modern, visually polished 2D **Tic Tac Toe** game built from scratch using **Godot Engine 4** and GDScript. Designed with a sleek dark-themed UI, smooth interactions, dynamic win/draw conditions, and custom sound effects.
 
-![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Web-blue)
 ![Engine](https://img.shields.io/badge/Engine-Godot_v4.x-blueviolet)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
+---
+
+## 🌐 Play Online
+
+You can play the game directly in your browser without downloading anything!
+
+👉 **[Play Tic Tac Toe on Itch.io](https://despresso-studio.itch.io/tic-tac-toe-game)**
 
 ---
 
@@ -28,7 +36,7 @@ A modern, visually polished 2D **Tic Tac Toe** game built from scratch using **G
 
 ## 📥 Download & Play (Windows)
 
-You don't need Godot installed to play the game!
+If you prefer playing offline on Windows:
 
 1. Go to the **[Releases](../../releases)** section of this repository.
 2. Download the latest release `.zip` file (`TicTacToe-Windows-v1.0.0.zip`).
