@@ -1,4 +1,4 @@
-# ❌ Tic Tac Toe Game (Godot 4) ⭕
+[# ❌ Tic Tac Toe Game (Godot 4) ⭕
 
 A modern, visually polished 2D **Tic Tac Toe** game built from scratch using **Godot Engine 4** and GDScript. Designed with a sleek dark-themed UI, smooth interactions, dynamic win/draw conditions, and custom sound effects.
 
@@ -42,3 +42,4 @@ If you prefer playing offline on Windows:
 2. Download the latest release `.zip` file (`TicTacToe-Windows-v1.0.0.zip`).
 3. Extract the contents (`Tic Tac Toe.exe` & `Tic Tac Toe.pck`) into the same folder.
 4. Run `Tic Tac Toe.exe` and enjoy!
+](https://github.com/KerolosShokry/Tic-Tac-Toe-Game)
